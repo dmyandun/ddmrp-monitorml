@@ -1,0 +1,28 @@
+# ─── Core ───────────────────────────────────────────────────────────────────
+anthropic>=0.25.0           # Anthropic API (Claude) — tool-calling loop
+
+# ─── Orquestacion de agentes ────────────────────────────────────────────────
+langgraph>=0.1.0            # LangGraph para AgenteOrquestador
+langchain-core>=0.2.0       # Interfaces base (Messages, Tools)
+
+# ─── ML ─────────────────────────────────────────────────────────────────────
+xgboost>=2.0.0              # Reentrenamiento incremental
+tensorflow>=2.16.0          # LSTM — fine-tuning incremental
+scikit-learn>=1.4.0         # Metricas (MAPE, R2), escaladores
+numpy>=1.26.0
+pandas>=2.2.0
+openpyxl>=3.1.0             # Lectura de archivos Excel
+
+# ─── Backend persistente ─────────────────────────────────────────────────────
+supabase>=2.4.0             # Cliente Supabase (PostgREST + auth)
+
+# ─── Frontend / UI ──────────────────────────────────────────────────────────
+fastapi>=0.111.0            # Servidor API — sirve el HTML de Stitch y expone endpoints
+uvicorn[standard]>=0.29.0  # Servidor ASGI para FastAPI
+python-multipart>=0.0.9    # Carga de archivos multipart (Excel upload)
+
+# ─── Utilidades ─────────────────────────────────────────────────────────────
+python-dotenv>=1.0.0        # Carga de variables de entorno
+pydantic>=2.7.0             # Validacion de datos y modelos
+httpx>=0.27.0               # Cliente HTTP async (usado internamente)
+tenacity>=8.3.0             # Reintentos con backoff exponencial
