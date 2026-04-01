@@ -1,0 +1,7 @@
+# Dependencias exclusivas del AgenteNotificador (Railway)
+# No incluye ML ni Gradio — proceso ligero independiente
+
+python-telegram-bot>=21.0.0  # Bot Telegram async
+supabase>=2.4.0               # Lectura/escritura directa a Supabase
+python-dotenv>=1.0.0
+tenacity>=8.3.0               # Reintentos con backoff exponencial
